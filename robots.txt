@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.lemesantini.com.br/sitemap.xml
+Sitemap: https://lemesantini.com.br/sitemap.xml
